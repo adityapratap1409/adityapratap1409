@@ -86,4 +86,3 @@ and automated power-profile switching.
 **Learning by building. Improving with every iteration.**
 
 </div>
-```
