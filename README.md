@@ -33,20 +33,23 @@ I'm a Computer Science student interested in building software, understanding sy
 - Interested in understanding how machine learning models are built, trained, and optimized.
 - I believe in learning through implementation, experimentation, and debugging.
 
-## Active Focus & Current Stack
+## Active Focus
 
-<details>
-  <summary><b>What I'm currently working with</b></summary>
-  <br>
+### Power Mode Switcher
 
-  - **Primary Build:** [`Power Mode Switcher`](https://github.com/adityapratap1409/power-mode-switcher) — A Rust-based Windows utility exploring game detection and automated power-profile switching. Currently a work in progress.
-  - **C++:** Programming fundamentals, OOP, and data structures.
-  - **Rust:** Systems-oriented development and Windows utilities.
-  - **Python:** Programming foundations and preparation for deeper AI/ML work.
-  - **Tools:** Git, GitHub, VS Code, and MSVC.
+[Repository](https://github.com/adityapratap1409/power-mode-switcher)
 
-</details>
+A Rust-based Windows utility exploring game detection
+and automated power-profile switching.
 
+**Status:** Work in progress.
+
+### Current Technologies
+
+- **C++** — OOP, programming fundamentals and DSA.
+- **Rust** — Systems programming and Windows utilities.
+- **Python** — Programming foundations and AI/ML preparation.
+- **Tools** — Git, GitHub, VS Code and MSVC.
 ## Learning & Practice
 
 <details>
