@@ -16,12 +16,14 @@ B.Tech CSE (Core) student at **VIT Bhopal University** (Batch of 2030) building 
 </details>
 
 <details>
-  <summary><b>2026–2030 Roadmap Snapshot</b> (click to expand)</summary>
+  <summary><b>2026–2030 Focus &amp; Roadmap</b> (click to expand)</summary>
   <br>
 
-</details>
+  1. **Core Engineering &amp; DSA:** Consistent daily problem-solving across Striver's A2Z sheet, LeetCode, and Codeforces alongside C++ and systems utilities
+  2. **AI/ML Model Engineering:** Progressive self-study through *Zero to Mastery ML* → *Made With ML* → *Neural Networks: Zero to Hero* → *LLMs from Scratch*
+  3. **Public Profile:** Focus on shipping code and building problem-solving depth first, expanding broader networking and public presence later in the degree
 
-### Live GitHub Telemetry
+</details>
 
 ### Live GitHub Telemetry
 
