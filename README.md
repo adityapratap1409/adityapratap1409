@@ -23,5 +23,7 @@ B.Tech CSE (Core) student at **VIT Bhopal University** (Batch of 2030) building 
 
 ### Live GitHub Telemetry
 
-![adityapratap1409 GitHub stats](https://github-readme-stats.vercel.app/api?username=adityapratap1409&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adityapratap1409&layout=compact&theme=tokyonight&hide_border=true)
+### Live GitHub Telemetry
+
+![adityapratap1409 GitHub stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
